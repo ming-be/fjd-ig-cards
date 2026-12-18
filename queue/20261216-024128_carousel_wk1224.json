@@ -1,0 +1,16 @@
+{
+  "id": "20261216-024128_carousel_wk1224",
+  "kind": "carousel",
+  "publish_at": "2026-12-24T01:45:00+00:00",
+  "caption": "IFC 모델은 층이나 구역을 지정해야 올릴 수 있고, 뒤에 올리는 스캔 데이터도 그 BIM 층에 맞춰 묶기 때문에 층부터 정합니다.\n\nFJD Trion Model Web의 건설 관리(Construction Management) 모듈은 BIM, 스캔 데이터, 현장 문제를 한곳에서 관리합니다. BIM은 건물의 물리적·기능적 특성을 디지털로 나타낸 모델이고, IFC는 건설 분야 지침이 BIM 데이터의 표준 포맷으로 정의한 형식입니다.\n\nIFC 파일을 올릴 때는 층이나 구역을 꼭 지정하고, 한 층에는 BIM 모델 하나만 둘 수 있습니다. 프로젝트는 BIM 파일로 만들고, 그 뒤에 스캔 데이터를 올리면서 스캔 시각과 맞는 BIM 층을 정합니다. 같은 프로젝트의 데이터는 층, 촬영 시각, 종류별로 정리됩니다.\n\n같은 층의 BIM 모델과 현장 점군(레이저로 잰 거리를 점으로 쌓은 3D 데이터)은 두 화면이 함께 움직이는 나란한 보기로 비교할 수 있습니다. 이 비교 화면은 현재 미리 보기 기능이며 다음 판에서 계속 다듬어진다고 합니다.\n\n저장해 두고 건설 관리 프로젝트를 만들 때 올리는 순서를 확인하는 데 참고하시기 바랍니다.\n\n※ 화면은 FJD 공식 업데이트 자료의 Trion Model Web 화면이며, 특정 현장 사례가 아닙니다. 일부 그림은 설명용 도식입니다.\n\n3D스캐너 문의는 FJD 한국 공식대리점 (주)블루아이즈로 문의주세요.\n📩 sales@blueyes.kr\n📞 070-8667-4865\n🌐 www.blueyes.kr\n\n#FJD #FJDTrion #블루아이즈 #TrionModelWeb #건설관리 #BIM #IFC #점군 #3D스캐너 #건설DX",
+  "media": [
+    "queue/20261216-024128_carousel_wk1224/01.jpg",
+    "queue/20261216-024128_carousel_wk1224/02.jpg",
+    "queue/20261216-024128_carousel_wk1224/03.jpg",
+    "queue/20261216-024128_carousel_wk1224/04.jpg",
+    "queue/20261216-024128_carousel_wk1224/05.jpg",
+    "queue/20261216-024128_carousel_wk1224/06.jpg",
+    "queue/20261216-024128_carousel_wk1224/07.jpg"
+  ],
+  "cover": null
+}
