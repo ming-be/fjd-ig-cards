@@ -1,0 +1,8 @@
+{
+  "id": "20261211-020913_reel_pc_t1_dims",
+  "kind": "reel",
+  "publish_at": "2026-12-14T04:20:00+00:00",
+  "status": "failed",
+  "error": "Instagram API 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AChmkpFYdsmmfMMhAEc5QZB\"}}",
+  "failed_at": "2026-12-14T04:41:09+00:00"
+}
