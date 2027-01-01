@@ -1,0 +1,16 @@
+{
+  "id": "20261225-105524_carousel_wk0105",
+  "kind": "carousel",
+  "publish_at": "2027-01-05T09:20:00+00:00",
+  "caption": "같은 땅을 두 번 스캔했다면, 그 사이 얼마나 늘고 줄었는지 어떻게 알 수 있을까요?\n\nFJD Trion Model의 Two Phase Comparison은 처음(기준) 점군과 나중(비교) 점군을 골라 계산하면 두 데이터의 차이를 얻는 기능입니다. 점군은 표면을 수많은 점으로 기록한 3D 데이터입니다. 하나를 첫 시점으로 정하면 다른 하나는 두 번째 시점으로 자동 지정됩니다.\n\n점군에 빈 곳이 생기면 비워 두거나, 평균·최대·최소 높이 또는 보간(주변 점군의 높이에 따라 자동으로 채움)으로 부피 계산에 넣을 수 있습니다. 계산이 끝나면 결과 창에 늘어난 부피(Added volume)와 줄어든 부피(Removed volume)가 표시되고, 보고서로 내보낼 수 있습니다.\n\n두 시점 비교는 재고 증감 추적에 쓰입니다. Trion Model의 부피 기능은 Enclosed Volume, Grids Volume, Two-phase Comparison 세 가지이며, 이 중 시간에 따른 변화를 보는 것이 두 시점 비교입니다. 그림의 설정 창과 결과 창은 FJD 공식 사용법의 시연 화면이고, 도식은 설명용입니다.\n\n3D스캐너 문의는 FJD 한국 공식대리점 (주)블루아이즈로 문의주세요.\n📩 sales@blueyes.kr\n📞 070-8667-4865\n🌐 www.blueyes.kr\n\n#FJD #FJDTrion #블루아이즈 #3D스캐너 #점군 #부피계산 #재고관리 #TwoPhaseComparison #TrionModel #측량",
+  "media": [
+    "queue/20261225-105524_carousel_wk0105/01.jpg",
+    "queue/20261225-105524_carousel_wk0105/02.jpg",
+    "queue/20261225-105524_carousel_wk0105/03.jpg",
+    "queue/20261225-105524_carousel_wk0105/04.jpg",
+    "queue/20261225-105524_carousel_wk0105/05.jpg",
+    "queue/20261225-105524_carousel_wk0105/06.jpg",
+    "queue/20261225-105524_carousel_wk0105/07.jpg"
+  ],
+  "cover": null
+}
